@@ -64,6 +64,30 @@ export default function ModalShowcase() {
           </Button>
         </Card>
 
+        {/* Random placed form buttons from modals */}
+        <Card className="p-6 border-2 border-dashed border-orange-400 bg-orange-50">
+          <h3 className="text-lg font-semibold mb-4 text-orange-800">
+            Modal Form Buttons (Outside Modal)
+          </h3>
+          <p className="text-sm text-orange-700 mb-4">
+            These are the exact same buttons that appear inside the modal forms:
+          </p>
+          <div className="flex justify-end space-x-2">
+            <Button
+              variant="outline"
+              onClick={() => alert("Cancel clicked outside modal!")}
+            >
+              Cancel
+            </Button>
+            <Button
+              type="submit"
+              onClick={() => alert("Submit clicked outside modal!")}
+            >
+              Submit
+            </Button>
+          </div>
+        </Card>
+
         {/* Shadow DOM Modal */}
         <Card className="p-6">
           <h2 className="text-2xl font-semibold mb-4">Shadow DOM Modal</h2>
